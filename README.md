@@ -14,7 +14,7 @@ O objetivo deste projeto é transformar os dados operacionais de vendas, estoque
   * **Análise temporal e de portfólio:** Evolução mensal (Faturamento vs. Lucro) e Top 10 produtos por lucro.
   * **Visão de crédito/recebíveis:** Distribuição de parcelas (A Vencer vs. Quitadas) e tabela de desempenho por produto com receita, CMV, lucro e margem.
   * 🔗 **Dashboard Interativo (Looker Studio):** [Acessar Painel Executivo Tear Mineiro](https://datastudio.google.com/s/g1ttbma-kPs)
-  * ![Print do Dashboard](caminho-do-print-dashboard.png)
+  * ![Print do Dashboard](Captura%20de%20tela%202026-12-23%20152114.png)
 
 ---
 
